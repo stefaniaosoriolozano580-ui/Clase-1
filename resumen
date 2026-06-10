@@ -1,0 +1,386 @@
+ANÁLISIS Y DISEÑO DE SOFTWARE – RESUMEN COMPLETO
+
+MÓDULO 1: ¿POR QUÉ ANALIZAR Y DISEÑAR?
+
+Idea principal
+
+Antes de programar es necesario planificar.
+
+Análisis: define qué necesita el usuario.
+
+Diseño: define cómo se construirá la solución.
+
+
+Importancia
+
+Muchos proyectos de software fracasan por requerimientos mal entendidos.
+
+Corregir errores es mucho más barato al inicio que cuando el sistema ya está funcionando.
+
+
+Regla 1-10-100
+
+Un error cuesta aproximadamente:
+
+$1 en análisis.
+
+$10 en diseño.
+
+$100 en programación.
+
+$1000 en producción.
+
+
+Ejemplo
+
+Así como una casa necesita planos antes de construirse, un software necesita análisis y diseño antes de programarse.
+
+Caso real
+
+La NASA perdió una sonda espacial porque un equipo trabajó con metros y otro con pies. Fue un problema de análisis y comunicación.
+
+
+---
+
+MÓDULO 2: CICLO DE VIDA DEL SOFTWARE
+
+Definición
+
+Es el conjunto de etapas por las que pasa un software desde su creación hasta su retiro.
+
+Fases
+
+1. Análisis
+
+Se identifican las necesidades del usuario.
+
+Resultado: Documento de requerimientos.
+
+Ejemplo: "El sistema debe permitir iniciar sesión."
+
+2. Diseño
+
+Se define la estructura y arquitectura del sistema.
+
+Resultado: Diagramas y prototipos.
+
+Ejemplo: Diseño de módulos y base de datos.
+
+3. Implementación
+
+Los programadores escriben el código.
+
+Resultado: Software desarrollado.
+
+4. Pruebas
+
+Se buscan errores y se verifica el funcionamiento.
+
+Resultado: Corrección de fallos.
+
+5. Despliegue
+
+El sistema se entrega a los usuarios.
+
+Resultado: Software en producción.
+
+6. Mantenimiento
+
+Se corrigen errores y se agregan mejoras.
+
+Resultado: Nuevas versiones del sistema.
+
+Dato importante
+
+En teoría las fases son lineales, pero en la práctica suelen repetirse porque aparecen nuevas necesidades.
+
+
+---
+
+MÓDULO 3: METODOLOGÍAS ESTRUCTURADAS
+
+Filosofía
+
+Planificar todo desde el principio.
+
+Son ideales cuando los requerimientos son claros y estables.
+
+Modelo Cascada (Waterfall)
+
+Características
+
+Las fases se realizan una tras otra.
+
+No se avanza hasta terminar la fase anterior.
+
+
+Ventajas
+
+Fácil de administrar.
+
+Excelente documentación.
+
+
+Desventajas
+
+Poco flexible ante cambios.
+
+El cliente ve el resultado al final.
+
+
+Modelo en V
+
+Características
+
+Cada fase de desarrollo tiene una fase de prueba relacionada.
+
+Forma una "V".
+
+
+Ventaja
+
+Permite detectar errores más fácilmente.
+
+Modelo Espiral
+
+Características
+
+El proyecto se desarrolla en ciclos.
+
+En cada ciclo se analiza el riesgo.
+
+
+Ventaja
+
+Reduce la posibilidad de fallos graves.
+
+¿Cuándo usar metodologías estructuradas?
+
+Bancos.
+
+Hospitales.
+
+Gobierno.
+
+Sistemas de control aéreo.
+
+
+
+---
+
+MÓDULO 4: METODOLOGÍAS ÁGILES
+
+Filosofía
+
+Adaptarse rápidamente a los cambios.
+
+Nacen con el Manifiesto Ágil (2001).
+
+Valores del Manifiesto Ágil
+
+1. Individuos e interacciones sobre procesos y herramientas.
+
+
+2. Software funcionando sobre documentación extensa.
+
+
+3. Colaboración con el cliente sobre negociación contractual.
+
+
+4. Responder al cambio sobre seguir un plan.
+
+
+
+Scrum
+
+Características
+
+Trabajo dividido en Sprints de 1 a 4 semanas.
+
+Entregas frecuentes.
+
+
+Roles
+
+Product Owner: define qué se debe desarrollar.
+
+Scrum Master: elimina obstáculos.
+
+Equipo de desarrollo: construye el producto.
+
+
+Reuniones
+
+Daily Meeting.
+
+Sprint Review.
+
+Retrospectiva.
+
+
+Kanban
+
+Características
+
+Utiliza un tablero visual:
+
+Por hacer → En proceso → En prueba → Terminado
+
+Objetivo
+
+Evitar acumular demasiadas tareas al mismo tiempo.
+
+XP (Extreme Programming)
+
+Prácticas
+
+Programación en parejas.
+
+Pruebas antes del código (TDD).
+
+Refactorización continua.
+
+Entregas pequeñas y frecuentes.
+
+
+¿Cuándo usar metodologías ágiles?
+
+Aplicaciones móviles.
+
+Tiendas virtuales.
+
+Videojuegos.
+
+Startups.
+
+
+
+---
+
+MÓDULO 5: COMPARACIÓN ENTRE METODOLOGÍAS
+
+Tipo de proyecto	Metodología recomendada
+
+Requerimientos fijos y alta seguridad	Estructurada
+Cambios frecuentes	Ágil
+Sistemas críticos	Cascada o Modelo V
+Aplicaciones modernas	Scrum o Kanban
+
+
+Metodología híbrida
+
+Combina elementos estructurados y ágiles según las necesidades del proyecto.
+
+
+---
+
+MÓDULO 6: REQUERIMIENTOS
+
+Definición
+
+Son las necesidades, funciones o restricciones que debe cumplir un sistema.
+
+Tipos de requerimientos
+
+Funcionales
+
+Describen lo que el sistema debe hacer.
+
+Ejemplos:
+
+Registrar usuarios.
+
+Iniciar sesión.
+
+Calcular promedios.
+
+
+No funcionales
+
+Describen características de calidad o restricciones.
+
+Ejemplos:
+
+Responder en menos de 2 segundos.
+
+Funcionar en dispositivos móviles.
+
+Proteger datos mediante cifrado.
+
+
+Características SMART
+
+Specific (Específico)
+
+Debe ser claro y sin ambigüedades.
+
+Measurable (Medible)
+
+Debe poder medirse.
+
+Achievable (Alcanzable)
+
+Debe ser posible de realizar.
+
+Relevant (Relevante)
+
+Debe aportar valor.
+
+Time-bound (Con plazo)
+
+Debe tener una fecha o límite definido.
+
+Ejemplo
+
+Incorrecto: "El sistema debe ser rápido."
+
+Correcto: "El sistema debe responder en menos de 2 segundos en el 95% de las consultas."
+
+Técnicas para obtener requerimientos
+
+Entrevistas.
+
+Encuestas.
+
+Observación.
+
+Talleres.
+
+Revisión de documentos.
+
+Prototipos.
+
+
+Dato importante
+
+Los requerimientos pueden cambiar durante el proyecto.
+
+
+---
+
+FRASES CLAVE PARA EL EXAMEN
+
+Análisis = Qué necesita el usuario.
+
+Diseño = Cómo se construirá la solución.
+
+Requerimiento funcional = Lo que hace el sistema.
+
+Requerimiento no funcional = Cómo debe comportarse el sistema.
+
+Metodología estructurada = Planificación rígida.
+
+Metodología ágil = Adaptación constante al cambio.
+
+Scrum trabaja con Sprints.
+
+Kanban utiliza tableros visuales.
+
+El ciclo de vida del software tiene seis fases: Análisis, Diseño, Implementación, Pruebas, Despliegue y Mantenimiento.
+
+
+Truco para memorizar las fases
+
+A D I P D M
+
+Análisis → Diseño → Implementación → Pruebas → Despliegue → Mantenimiento.
