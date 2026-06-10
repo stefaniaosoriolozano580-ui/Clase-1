@@ -1,16 +1,41 @@
+# Mapa Mental - Análisis y Diseño de Software
+
 ```mermaid
 mindmap
   root((Análisis y Diseño de Software))
 
-      Módulo 1: Análisis y Diseño
-            Análisis
-                    Define qué necesita el usuario
-                          Diseño
-                                  Define cómo se construirá la solución
+    Análisis y Diseño
+      Análisis = Qué
+      Diseño = Cómo
+      Importancia
+        Evita errores
+        Reduce costos
 
-                                      Módulo 2: Ciclo de Vida
-                                            Análisis
-                                                    Requerimientos
-                                                          Diseño
-                                                                  Diagramas y prototipos
-                                                                  ```
+    Ciclo de Vida
+      Análisis
+      Diseño
+      Implementación
+      Pruebas
+      Despliegue
+      Mantenimiento
+
+    Metodologías
+      Estructuradas
+        Cascada
+        Modelo V
+        Espiral
+      Ágiles
+        Scrum
+        Kanban
+        XP
+
+    Requerimientos
+      Funcionales
+      No Funcionales
+      SMART
+
+    Comparación
+      Estructurada
+      Ágil
+      Híbrida
+```
